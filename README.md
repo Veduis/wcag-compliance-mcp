@@ -4,6 +4,8 @@ MCP server for WCAG 2.2 audits, verified remediation examples, and U.S. accessib
 
 Built from a benchmark that was verified in headless Chromium: 64 fail/pass HTML pairs executed against axe-core 4.14.0, all 87 WCAG 2.2 success criteria, and 21 sourced regulatory dates from the 1990 ADA through the 2028 DOJ Title II deadline.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-veduis-wcag-compliance-mcp-f0b75e1f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-veduis-wcag-compliance-mcp-f0b75e1f)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23781867.svg)](https://doi.org/10.5281/zenodo.23781867)
 
 Listed in the official MCP registry as `io.github.Veduis/wcag-compliance-mcp`, on the [97k star MCP directory](https://github.com/punkpeye/awesome-mcp-servers/pull/18046), and in the [accessibility tools list](https://github.com/brunopulis/awesome-a11y/pull/363).
